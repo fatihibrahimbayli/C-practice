@@ -1,0 +1,14 @@
+C:\Users\fatihgi\Desktop\CSharpLab1\CSharpLab1\CSharpLab1\bin\Debug\net8.0\CSharpLab1.exe
+C:\Users\fatihgi\Desktop\CSharpLab1\CSharpLab1\CSharpLab1\bin\Debug\net8.0\CSharpLab1.deps.json
+C:\Users\fatihgi\Desktop\CSharpLab1\CSharpLab1\CSharpLab1\bin\Debug\net8.0\CSharpLab1.runtimeconfig.json
+C:\Users\fatihgi\Desktop\CSharpLab1\CSharpLab1\CSharpLab1\bin\Debug\net8.0\CSharpLab1.dll
+C:\Users\fatihgi\Desktop\CSharpLab1\CSharpLab1\CSharpLab1\bin\Debug\net8.0\CSharpLab1.pdb
+C:\Users\fatihgi\Desktop\CSharpLab1\CSharpLab1\CSharpLab1\obj\Debug\net8.0\CSharpLab1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatihgi\Desktop\CSharpLab1\CSharpLab1\CSharpLab1\obj\Debug\net8.0\CSharpLab1.AssemblyInfoInputs.cache
+C:\Users\fatihgi\Desktop\CSharpLab1\CSharpLab1\CSharpLab1\obj\Debug\net8.0\CSharpLab1.AssemblyInfo.cs
+C:\Users\fatihgi\Desktop\CSharpLab1\CSharpLab1\CSharpLab1\obj\Debug\net8.0\CSharpLab1.csproj.CoreCompileInputs.cache
+C:\Users\fatihgi\Desktop\CSharpLab1\CSharpLab1\CSharpLab1\obj\Debug\net8.0\CSharpLab1.dll
+C:\Users\fatihgi\Desktop\CSharpLab1\CSharpLab1\CSharpLab1\obj\Debug\net8.0\refint\CSharpLab1.dll
+C:\Users\fatihgi\Desktop\CSharpLab1\CSharpLab1\CSharpLab1\obj\Debug\net8.0\CSharpLab1.pdb
+C:\Users\fatihgi\Desktop\CSharpLab1\CSharpLab1\CSharpLab1\obj\Debug\net8.0\CSharpLab1.genruntimeconfig.cache
+C:\Users\fatihgi\Desktop\CSharpLab1\CSharpLab1\CSharpLab1\obj\Debug\net8.0\ref\CSharpLab1.dll
